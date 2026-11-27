@@ -1,0 +1,41 @@
+# Tests and GUI automation
+/tests/
+
+# Documentation and reference images
+*.md
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+
+# Visual Studio user state
+/.vs/
+*.user
+*.suo
+*.ncb
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.opendb
+*.aps
+
+# Build outputs
+/bin/
+/obj/
+/build/
+*.exe
+*.dll
+*.lib
+*.exp
+*.obj
+*.res
+*.pdb
+*.ilk
+*.idb
+*.tlog
+*.log
+*.cache
+
+# Generated configuration
+/autoexec.cfg
